@@ -472,6 +472,11 @@ button:focus-visible {
   border-radius: var(--radius-card-sm);
 }
 
+/* Light screenshots need an edge so they don't blend into the white card */
+.project-visual-img--light {
+  border: 1px solid var(--color-border);
+}
+
 .sparkle {
   position: absolute;
   width: 44px;
